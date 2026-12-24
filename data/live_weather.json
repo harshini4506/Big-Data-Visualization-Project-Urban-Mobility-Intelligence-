@@ -1,7 +1,7 @@
 {
-  "observed_at": "2026-12-23T22:45:00",
-  "relative_humidity_percent": 83,
-  "temperature_c": 14.5,
-  "weather_code": 3,
-  "wind_speed_kmh": 28.8
+  "observed_at": "2026-12-24T05:45:00",
+  "relative_humidity_percent": 93,
+  "temperature_c": 14.9,
+  "weather_code": 53,
+  "wind_speed_kmh": 42.1
 }
