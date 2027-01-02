@@ -1,7 +1,7 @@
 {
-  "observed_at": "2027-01-01T21:45:00",
-  "relative_humidity_percent": 74,
-  "temperature_c": 0.3,
-  "weather_code": 0,
-  "wind_speed_kmh": 7.0
+  "observed_at": "2027-01-02T05:00:00",
+  "relative_humidity_percent": 82,
+  "temperature_c": 1.1,
+  "weather_code": 3,
+  "wind_speed_kmh": 10.0
 }
